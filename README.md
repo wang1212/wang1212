@@ -23,13 +23,6 @@ Some interesting things I created:
 - [Apache ECharts APIs Guide](https://wang1212.github.io/echarts-api-docs/)
 - [ReactiveZRender](https://github.com/wang1212/reactive-zrender)
 
-### 🍺 My GitHub Statistics
-
-<p>
-  <img height="180rem" src="https://github-readme-stats.vercel.app/api?username=wang1212&show_icons=true" />
-  <img height="180rem" src="https://github-readme-stats.vercel.app/api/top-langs/?layout=compact&username=wang1212&exclude_repo=wang1212.github.io&langs_count=10&hide=html,ejs" />
-</p>
-
 ---
 
 [:point_right: Go see my blog!](https://wang1212.github.io/)

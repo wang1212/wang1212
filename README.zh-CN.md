@@ -23,13 +23,6 @@ _一名全栈 Builder，正在探索 AI 时代的开发方式、知识工作流�
 - [Apache ECharts APIs Guide](https://wang1212.github.io/echarts-api-docs/)
 - [ReactiveZRender](https://github.com/wang1212/reactive-zrender)
 
-### 🍺 我的 GitHub 统计信息
-
-<p>
-  <img height="180rem" src="https://github-readme-stats.vercel.app/api?username=wang1212&show_icons=true&locale=cn" />
-  <img height="180rem" src="https://github-readme-stats.vercel.app/api/top-langs/?layout=compact&username=wang1212&exclude_repo=wang1212.github.io&langs_count=10&hide=html,ejs&locale=cn" />
-</p>
-
 ---
 
 [:point_right: 去看看我的博客！](https://wang1212.github.io/)
