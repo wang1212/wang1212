@@ -16,6 +16,7 @@ I participated in the work of Chinese translation of some documents:
 
 Some interesting things I created:
 
+- [Agent Skills](https://github.com/wang1212/skills)
 - [Awesome-Favorites-List](https://wang1212.github.io/awesome-favorites-list)
 - [User Script](https://github.com/wang1212/user-script)
 - [Node Packages](https://www.npmjs.com/~wang1212)

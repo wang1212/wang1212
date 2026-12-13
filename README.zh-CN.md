@@ -16,6 +16,7 @@ _一名全栈 Builder，正在探索 AI 时代的开发方式、知识工作流�
 
 一些我创造的有趣的东西：
 
+- [Agent Skills](https://github.com/wang1212/skills)
 - [Awesome-Favorites-List](https://wang1212.github.io/awesome-favorites-list)
 - [User Script](https://github.com/wang1212/user-script)
 - [Node Packages](https://www.npmjs.com/~wang1212)
