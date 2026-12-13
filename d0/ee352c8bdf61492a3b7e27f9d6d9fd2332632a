@@ -1,0 +1,27 @@
+README.zh-CN.md
+  s_bcf4d1e9653068::t_061a1ca70f3643 3
+README.md
+  s_bcf4d1e9653068::t_a8e83f8e9d681b 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d0ee352c8bdf61492a3b7e27f9d6d9fd2332632a",
+  "prompts": {},
+  "sessions": {
+    "s_bcf4d1e9653068": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "e160a368-37dd-4a4d-92bd-0321e0f3828b",
+        "model": "codefuse_official_channel/GLM-5.3-Flash"
+      },
+      "human_author": "wang1212 <mrwang1212@126.com>"
+    }
+  },
+  "trace_turns": {
+    "t_061a1ca70f3643": 4,
+    "t_570c2cf6f5a8dc": 5,
+    "t_729c2468e9a3ed": 5,
+    "t_a8e83f8e9d681b": 4
+  }
+}
