@@ -16,13 +16,13 @@
 ## Projects
 
 - **[Agent Skills](https://github.com/wang1212/skills)** — Agent Skills for full-stack builders and AI-native knowledge work.
-- **[Awesome Favorites List](https://wang1212.github.io/awesome-favorites-list/)** — A curated list of open-source projects, websites, books, and software.
-- **[Apache ECharts APIs Guide](https://wang1212.github.io/echarts-api-docs/)** — A quick-reference guide to Apache ECharts APIs.
+- **[Awesome Favorites List](https://wang1212.dev/awesome-favorites-list/)** — A curated list of open-source projects, websites, books, and software.
+- **[Apache ECharts APIs Guide](https://wang1212.dev/echarts-api-docs/)** — A quick-reference guide to Apache ECharts APIs.
 - **[ReactiveZRender](https://github.com/wang1212/reactive-zrender)** — A declarative drawing library built on ZRender.
 - **[Awesome Template](https://github.com/wang1212/awesome-template)** — Templates for configuring frameworks, libraries, and dev environments.
 - **[User Script](https://github.com/wang1212/user-script)** — Browser userscripts for daily use.
 - **[Node Packages](https://www.npmjs.com/~wang1212)** — Node packages published on npm.
-- **[The Book of Ruby](https://wang1212.github.io/the-book-of-ruby/)** — Chinese translation of The Book of Ruby.
+- **[The Book of Ruby](https://wang1212.dev/the-book-of-ruby/)** — Chinese translation of The Book of Ruby.
 - **[V8 中文](https://v8.js.cn/)** — Chinese translation of the official V8 blog.
 
 ---

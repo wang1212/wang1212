@@ -16,13 +16,13 @@
 ## 个人项目
 
 - **[Agent Skills](https://github.com/wang1212/skills)** — 面向全栈 Builder 与 AI 原生知识工作的 Agent Skills。
-- **[Awesome Favorites List](https://wang1212.github.io/awesome-favorites-list/)** — 收藏列表，整理开源项目、网站、书籍与软件。
-- **[Apache ECharts APIs Guide](https://wang1212.github.io/echarts-api-docs/)** — Apache ECharts API 速查文档。
+- **[Awesome Favorites List](https://wang1212.dev/awesome-favorites-list/)** — 收藏列表，整理开源项目、网站、书籍与软件。
+- **[Apache ECharts APIs Guide](https://wang1212.dev/echarts-api-docs/)** — Apache ECharts API 速查文档。
 - **[ReactiveZRender](https://github.com/wang1212/reactive-zrender)** — 基于 ZRender 的声明式设计绘图库。
 - **[Awesome Template](https://github.com/wang1212/awesome-template)** — 各种框架、库的配置与开发环境模板。
 - **[User Script](https://github.com/wang1212/user-script)** — 日常使用的浏览器用户脚本工具。
 - **[Node Packages](https://www.npmjs.com/~wang1212)** — 发布在 npm 上的 Node 包集合。
-- **[The Book of Ruby](https://wang1212.github.io/the-book-of-ruby/)** — Ruby 入门书中文翻译。
+- **[The Book of Ruby](https://wang1212.dev/the-book-of-ruby/)** — Ruby 入门书中文翻译。
 - **[V8 中文](https://v8.js.cn/)** — V8 官方博客中文翻译。
 
 ---
