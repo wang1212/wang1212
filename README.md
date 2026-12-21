@@ -16,9 +16,12 @@
 ## Projects
 
 - **[Agent Skills](https://github.com/wang1212/skills)** — Agent Skills for full-stack builders and AI-native knowledge work.
+- **[Storytelling Web](https://github.com/wang1212/storytelling-web)** — An Agent Skill for creating animation-rich, exploratory visual web pages from text content.
 - **[Awesome Favorites List](https://wang1212.dev/awesome-favorites-list/)** — A curated list of open-source projects, websites, books, and software.
 - **[Apache ECharts APIs Guide](https://wang1212.dev/echarts-api-docs/)** — A quick-reference guide to Apache ECharts APIs.
 - **[ReactiveZRender](https://github.com/wang1212/reactive-zrender)** — A declarative drawing library built on ZRender.
+- **[ZRender Inspector](https://wang1212.dev/zrender-inspector/)** — A ZRender element inspector for development and debugging.
+- **[Mapbox GL Plugin Layer Group](https://github.com/wang1212/mapbox-gl-plugin-layer-group)** — A Mapbox GL plugin for layer group management.
 - **[Awesome Template](https://github.com/wang1212/awesome-template)** — Templates for configuring frameworks, libraries, and dev environments.
 - **[User Script](https://github.com/wang1212/user-script)** — Browser userscripts for daily use.
 - **[Node Packages](https://www.npmjs.com/~wang1212)** — Node packages published on npm.
