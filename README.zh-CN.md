@@ -1,29 +1,30 @@
-## 你好呀！👋 [[Go English]](./README.md)
+## 你好呀！👋 [[English]](./README.md)
 
-_一名全栈 Builder，正在探索 AI 时代的开发方式、知识工作流与一人公司（Solo Building）实践。_
+<a href="https://wang1212.dev/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://wang1212.dev/whoami/dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://wang1212.dev/whoami/light.svg" />
+    <img src="https://wang1212.dev/whoami/light.svg" alt="不如怀念 - 全栈 Builder" />
+  </picture>
+</a>
 
-<p align="center">
-  <!-- Dark theme SVG -->
-  <img src="images/breakout-dark.svg#gh-dark-mode-only" alt="GitHub Breakout" />
-</p>
+## 我在做的产品
 
-### ☕ 业余时间的花费
+- <img src="https://wang1212.dev/img/products/antv.png" width="24" height="24" alt="" /> **[AntV](https://antv.antgroup.com/)** · `antv.antgroup.com` — 蚂蚁集团企业级 AI 数据可视化解决方案。
+- <img src="https://wang1212.dev/img/products/weavefox.png" width="24" height="24" alt="" /> **[WeaveFox](https://www.weavefox.cn/)** · `weavefox.cn` — 蚂蚁集团 AI 全栈应用创作平台，用自然语言创造并发布独立应用。
 
-我参与了一些文档的中文翻译工作：
+## 个人项目
 
-- [the-book-of-ruby](https://wang1212.github.io/the-book-of-ruby/)
-- [v8.dev](https://v8.js.cn/)
-
-一些我创造的有趣的东西：
-
-- [Agent Skills](https://github.com/wang1212/skills)
-- [Awesome-Favorites-List](https://wang1212.github.io/awesome-favorites-list)
-- [User Script](https://github.com/wang1212/user-script)
-- [Node Packages](https://www.npmjs.com/~wang1212)
-- [Awesome-Template](https://github.com/wang1212/awesome-template)
-- [Apache ECharts APIs Guide](https://wang1212.github.io/echarts-api-docs/)
-- [ReactiveZRender](https://github.com/wang1212/reactive-zrender)
+- **[Agent Skills](https://github.com/wang1212/skills)** — 面向全栈 Builder 与 AI 原生知识工作的 Agent Skills。
+- **[Awesome Favorites List](https://wang1212.github.io/awesome-favorites-list/)** — 收藏列表，整理开源项目、网站、书籍与软件。
+- **[Apache ECharts APIs Guide](https://wang1212.github.io/echarts-api-docs/)** — Apache ECharts API 速查文档。
+- **[ReactiveZRender](https://github.com/wang1212/reactive-zrender)** — 基于 ZRender 的声明式设计绘图库。
+- **[Awesome Template](https://github.com/wang1212/awesome-template)** — 各种框架、库的配置与开发环境模板。
+- **[User Script](https://github.com/wang1212/user-script)** — 日常使用的浏览器用户脚本工具。
+- **[Node Packages](https://www.npmjs.com/~wang1212)** — 发布在 npm 上的 Node 包集合。
+- **[The Book of Ruby](https://wang1212.github.io/the-book-of-ruby/)** — Ruby 入门书中文翻译。
+- **[V8 中文](https://v8.js.cn/)** — V8 官方博客中文翻译。
 
 ---
 
-[:point_right: 去看看我的博客！](https://wang1212.dev/)
+[访问博客 →](https://wang1212.dev/)
