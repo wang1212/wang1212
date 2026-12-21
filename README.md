@@ -26,4 +26,4 @@ Some interesting things I created:
 
 ---
 
-[:point_right: Go see my blog!](https://wang1212.github.io/)
+[:point_right: Go see my blog!](https://wang1212.dev/)

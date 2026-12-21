@@ -26,4 +26,4 @@ _一名全栈 Builder，正在探索 AI 时代的开发方式、知识工作流�
 
 ---
 
-[:point_right: 去看看我的博客！](https://wang1212.github.io/)
+[:point_right: 去看看我的博客！](https://wang1212.dev/)
