@@ -11,7 +11,7 @@
 ## 我在做的产品
 
 - <img src="https://wang1212.dev/img/products/antv.png" width="24" height="24" alt="" /> **[AntV](https://antv.antgroup.com/)** · `antv.antgroup.com` — 蚂蚁集团企业级 AI 数据可视化解决方案。
-- <img src="https://wang1212.dev/img/products/weavefox.png" width="24" height="24" alt="" /> **[WeaveFox](https://www.weavefox.cn/)** · `weavefox.cn` — 蚂蚁集团 AI 全栈应用创作平台，用自然语言创造并发布独立应用。
+- <img src="https://wang1212.dev/img/products/weavefox.png" width="24" height="24" alt="" /> **[WeaveFox](https://www.weavefox.cn/)** · `www.weavefox.cn` — 蚂蚁集团 AI 全栈应用创作平台，用自然语言创造并发布独立应用。
 
 ## 个人项目
 

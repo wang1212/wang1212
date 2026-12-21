@@ -13,7 +13,7 @@ Full-stack builder exploring AI-native workflows, indie development, and one-per
 ## Things I ship
 
 - <img src="https://wang1212.dev/img/products/antv.png" width="24" height="24" alt="" /> **[AntV](https://antv.antgroup.com/)** · `antv.antgroup.com` — Ant Group's enterprise-grade AI data visualization solution.
-- <img src="https://wang1212.dev/img/products/weavefox.png" width="24" height="24" alt="" /> **[WeaveFox](https://www.weavefox.cn/)** · `weavefox.cn` — Ant Group's AI full-stack app creation platform. Create and publish standalone apps in natural language.
+- <img src="https://wang1212.dev/img/products/weavefox.png" width="24" height="24" alt="" /> **[WeaveFox](https://www.weavefox.cn/)** · `www.weavefox.cn` — Ant Group's AI full-stack app creation platform. Create and publish standalone apps in natural language.
 
 ## Projects
 
