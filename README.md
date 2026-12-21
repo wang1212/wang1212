@@ -2,13 +2,11 @@
 
 <a href="https://wang1212.dev/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://wang1212.dev/whoami/dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://wang1212.dev/whoami/light.svg" />
-    <img src="https://wang1212.dev/whoami/light.svg" alt="不如怀念 - Full-stack Builder" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://wang1212.dev/whoami/en/dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://wang1212.dev/whoami/en/light.svg" />
+    <img src="https://wang1212.dev/whoami/en/light.svg" alt="不如怀念 - Full-stack Builder" />
   </picture>
 </a>
-
-Full-stack builder exploring AI-native workflows, indie development, and one-person business.
 
 ## Things I ship
 
