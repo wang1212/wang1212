@@ -4,9 +4,11 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://wang1212.dev/whoami/dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://wang1212.dev/whoami/light.svg" />
-    <img src="https://wang1212.dev/whoami/light.svg" alt="不如怀念 - 全栈 Builder" />
+    <img src="https://wang1212.dev/whoami/light.svg" alt="不如怀念 @wang1212 — 全栈 Builder，探索 AI-native 工作流、独立开发与一人公司实践。 Full-stack Builder · Exploring AI-native workflows, indie development & one-person business." />
   </picture>
 </a>
+
+做产品、写开源、也写字，过程全部摊开在这里。
 
 ## 我在做的产品
 
