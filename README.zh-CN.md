@@ -30,4 +30,4 @@
 
 ---
 
-[访问站点 →](https://wang1212.dev/)
+[wang1212.dev →](https://wang1212.dev/)
