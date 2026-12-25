@@ -30,4 +30,4 @@
 
 ---
 
-[Visit my site →](https://wang1212.dev/)
+[wang1212.dev →](https://wang1212.dev/)
