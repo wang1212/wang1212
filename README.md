@@ -8,6 +8,8 @@
   </picture>
 </a>
 
+Building products, shipping open source, writing it down — all in the open.
+
 ## Things I ship
 
 - <img src="https://wang1212.dev/img/products/antv.png" width="24" height="24" alt="" /> **[AntV](https://antv.antgroup.com/)** · `antv.antgroup.com` — Ant Group's enterprise-grade AI data visualization solution.
